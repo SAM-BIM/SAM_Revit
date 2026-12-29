@@ -1,5 +1,14 @@
 # Project Progress - SAM_Revit (2026-Q4)
 
+## Q4 release merged into master (SAM_Revit#25) - 2026-12-29
+
+- **PR/status:** [SAM_Revit#25](https://github.com/SAM-BIM/SAM_Revit/pull/25) merged into `master` at `260a60f3b72da80135562346a795c093a2eacd07` on 2026-12-29.
+- **Work:** promoted `release/2026-Q4` (`b572842ac5d1b96978f3b22de182590ba1f9ff94`) into `master` with a merge commit. The merge tree equals the release tree.
+- **Decisions:** the release branch is `sow/2026-Q4` without the internal agent and continuity files; other internal-looking documentation is retained, and non-essential documentation housekeeping is deferred to Q1 (owner, 2026-12-29).
+- **Validation:** push-to-`master` runs on the merge commit: [Build (Windows) - SAM_Revit (2025/2026/2027) success](https://github.com/SAM-BIM/SAM_Revit/actions/runs/52555152351).
+- **Remaining gaps:** Not done, as instructed: installer, tags, publication, deployment, quarter freeze, Q1 bootstrap. `sow/2026-Q4` and `release/2026-Q4` are kept.
+- **Follow-up:** none for this merge. Installer, tags and publication remain a separate owner decision.
+
 ## Q4 agent instructions rollout closeout - 2026-10-12
 
 - SAM-BIM/SAM_Revit#23 merged as `47dea38074577ad8ff51b72102f197ec9baa133a` (merge commit pinned to approved head `15276a192607f8ea3330ef9a130f309306376367`; base `sow/2026-Q4` `dacdf185fd4b6f27fd9c8c24d41338c32df6f493`; validated content `57f0503459a104d5160e781e749fd88cc9c4b233`). Owner-authorized 2026-10-12 after an independent review (`AGENT_ROLLOUT_REVIEW_2026-10-12.md`, local to the owner's workspace, not committed).
